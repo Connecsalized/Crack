@@ -1,0 +1,1384 @@
+-- filename: 
+-- version: lua51
+-- line: [0, 0] id: 1
+local r0_1 = getgenv()
+r0_1.whscript = "RSS"
+r0_1 = getgenv()
+r0_1.webhookexecUrl = "https://discord.com/api/webhooks/1391611056622932019/N5KyoNawOK57cSOgWQ57U_h2PkWiRHc3Hf-V1fL5uv6nMSw4cRym9cxAuLv0H3Q1_OFW"
+r0_1 = gethui()
+local r2_1 = Instance.new("Folder")
+r2_1.Name = "screen"
+local r3_1 = game:GetService("Players")
+local r4_1 = r0_1:FindFirstChild("screen")
+if not r4_1 then
+  warn("Is there an issue with the script? make a ticket.")
+  r4_1 = gethui()
+  local r6_1 = Instance.new("Folder")
+  r6_1.Name = "screen2"
+  local r7_1 = r4_1:FindFirstChild("screen2")
+  if not r7_1 then
+    r3_1.LocalPlayer:Kick("Stop tryna spam my shit nigga")
+  end
+  r7_1 = gethui()
+  r6_1.Parent = r7_1
+end
+r4_1 = gethui()
+r2_1.Parent = r4_1
+r4_1 = game:GetService("Players")
+r7_1 = tostring(game.JobId)
+local r8_1 = game:GetService("MarketplaceService")
+r8_1 = r8_1:GetProductInfo(game.PlaceId)
+local r9_1 = game:GetService("UserInputService")
+r9_1 = r9_1:GetPlatform()
+if r9_1 == Enum.Platform.Windows then
+  if "PC ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½" then
+  end
+end
+local r11_1 = os.date("%Y-%m-%d %H:%M:%S")
+local r12_1 = game:GetService("Workspace")
+local r13_1 = math.floor(r12_1.CurrentCamera.ViewportSize.X)
+local r14_1 = math.floor(r12_1.CurrentCamera.ViewportSize.Y)
+local r15_1 = game:GetService("Stats")
+r15_1 = r15_1:GetTotalMemoryUsageMb()
+local r16_1 = r4_1:GetPlayers()
+if not r3_1.LocalPlayer.Character then
+  local r18_1 = r3_1.LocalPlayer.Character:FindFirstChild("Humanoid")
+  if not r18_1 then
+    if r3_1.LocalPlayer.Character.Humanoid.Health then
+    end
+  end
+end
+if not r3_1.LocalPlayer.Character then
+  local r19_1 = r3_1.LocalPlayer.Character:FindFirstChild("Humanoid")
+  if not r19_1 then
+    if r3_1.LocalPlayer.Character.Humanoid.MaxHealth then
+    end
+  end
+end
+if not r3_1.LocalPlayer.Character then
+  local r20_1 = r3_1.LocalPlayer.Character:FindFirstChild("HumanoidRootPart")
+  if not r20_1 then
+    if r3_1.LocalPlayer.Character.HumanoidRootPart.Position then
+    end
+  end
+end
+local r22_1 = getgenv()
+if r22_1.ExecLogSecret then
+  r22_1 = getgenv()
+  r22_1.ExecLogSecret = false
+end
+r22_1 = getgenv()
+if r22_1.whscript then
+  r22_1 = getgenv()
+  r22_1.whscript = "Cerium Script Logger"
+end
+task.wait(5)
+local r24_1 = game:GetService("Stats")
+local r25_1 = r24_1.Network.ServerStatsItem["Data Ping"]:GetValueString()
+local r26_1 = tonumber(r25_1:match("(%d+)"))
+if r26_1 then
+end
+local r27_1 = function()
+  -- line: [0, 0] id: 8
+  local r2_8 = function()
+    -- line: [0, 0] id: 9
+    return upval_0.MembershipType
+  end
+  local r1_8, r2_8 = pcall(r2_8)
+  if not r1_8 then
+    if r2_8 == Enum.MembershipType.None then
+    end
+  end
+  return "Failed to retrieve Membership"
+end
+local r28_1 = r27_1()
+local r29_1 = getgenv()
+local r34_1 = getgenv()
+local r33_1 = tonumber(2829617)
+local r36_1 = getgenv()
+local r44_1 = os.time()
+local r42_1 = os.date("%Y-%m-%d", r44_1 - r3_1.LocalPlayer.AccountAge * 86400)
+r44_1 = os.date("%H:%M:%S")
+local r47_1 = identifyexecutor()
+r42_1 = tostring("N/A")
+local r35_1 = os.date({name = "Account Info", value = "```Age: " .. r3_1.LocalPlayer.AccountAge .. " days\
+Premium: " .. r28_1 .. "\
+Created: " .. r42_1 .. "```", inline = true})
+local r31_1 = game:GetService({text = "Cerium Script Logger | " .. r35_1, icon_url = "https://cdn.discordapp.com/attachments/874587083291885608/874587083291885608/logo.png"})
+r31_1 = r31_1:JSONEncode(r30_1)
+if http_request then
+  if request then
+    if not syn then
+      if syn.request then
+      end
+      if not fluxus then
+        if fluxus.request then
+        end
+        if not http then
+        end
+      end
+    end
+  end
+end
+request = http.request
+request({name = "Player Info", value = "```Username: " .. r3_1.LocalPlayer.Name .. "\
+Display Name: " .. r3_1.LocalPlayer.DisplayName .. "\
+User ID: " .. r3_1.LocalPlayer.UserId .. "\
+Profile: [View](https://www.roblox.com/users/" .. r3_1.LocalPlayer.UserId .. "/profile)```", inline = true})
+r4_1 = game:GetService("TweenService")
+local r5_1 = game:GetService("UserInputService")
+r6_1 = game:GetService("RunService")
+r7_1 = game:GetService("Players")
+local r10_1 = Color3.fromRGB(35, 37, 43)
+r10_1 = Color3.fromRGB(45, 47, 54)
+r10_1 = Color3.fromRGB(88, 101, 242)
+r10_1 = Color3.fromRGB(255, 255, 255)
+r10_1 = Color3.fromRGB(180, 180, 180)
+r10_1 = Color3.fromRGB(87, 242, 135)
+r10_1 = Color3.fromRGB(237, 66, 69)
+r9_1 = Instance.new("ScreenGui")
+r10_1 = r7_1.LocalPlayer:WaitForChild("PlayerGui")
+r10_1 = Instance.new("Frame")
+r11_1 = UDim2.new(0, 400, 0, 400)
+r10_1.Size = r11_1
+r11_1 = UDim2.new(0.5, 0, 0.5, 0)
+r10_1.Position = r11_1
+r11_1 = Vector2.new(0.5, 0.5)
+r10_1.AnchorPoint = r11_1
+r10_1.BackgroundColor3 = r8_1.Colors.Main
+r10_1.BorderSizePixel = 0
+r10_1.ClipsDescendants = true
+r10_1.Parent = r9_1
+r11_1 = Instance.new("UICorner")
+r12_1 = UDim.new(0, 8)
+r11_1.CornerRadius = r12_1
+r11_1.Parent = r10_1
+r12_1 = Instance.new("UIStroke")
+r13_1 = Color3.new(1, 1, 1)
+r12_1.Color = r13_1
+r12_1.Transparency = 0.8
+r12_1.Thickness = 1
+r12_1.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+r12_1.Parent = r10_1
+r13_1 = Instance.new("Frame")
+r14_1 = UDim2.new(1, 0, 0, 35)
+r13_1.Size = r14_1
+r13_1.BackgroundColor3 = r8_1.Colors.Secondary
+r13_1.BorderSizePixel = 0
+r13_1.Parent = r10_1
+r14_1 = Instance.new("TextLabel")
+r15_1 = UDim2.new(1, 0, 1, 0)
+r14_1.Size = r15_1
+r14_1.BackgroundColor3 = r8_1.Colors.Secondary
+r14_1.BackgroundTransparency = 1
+r14_1.Text = "Terms of Service"
+r14_1.Font = r8_1.Fonts.Title
+r14_1.TextColor3 = r8_1.Colors.Text
+r14_1.TextSize = 16
+r14_1.TextXAlignment = Enum.TextXAlignment.Center
+r14_1.Parent = r13_1
+r15_1 = Instance.new("ScrollingFrame")
+r16_1 = UDim2.new(1, -20, 0, 300)
+r15_1.Size = r16_1
+r16_1 = UDim2.new(0.5, 0, 0, 45)
+r15_1.Position = r16_1
+r16_1 = Vector2.new(0.5, 0)
+r15_1.AnchorPoint = r16_1
+r15_1.BackgroundTransparency = 1
+r15_1.ScrollBarThickness = 6
+r15_1.ScrollBarImageColor3 = r8_1.Colors.TextSecondary
+r16_1 = UDim2.new(0, 0, 0, 600)
+r15_1.CanvasSize = r16_1
+r15_1.Parent = r10_1
+r16_1 = Instance.new("TextLabel")
+local r17_1 = UDim2.new(1, -20, 0, 600)
+r16_1.Size = r17_1
+r16_1.BackgroundTransparency = 1
+r16_1.Text = "\r\
+Script Terms of Service (TOS)\r\
+By using this script, you agree to the following terms:\r\
+\r\
+1. Security & Logging\r\
+Your HWID (Hardware ID) is logged upon script execution for security and anti-abuse purposes.\r\
+Attempting to bypass, spoof, or tamper with HWID logging is strictly prohibited.\r\
+Any suspicious or unauthorized behavior may result in permanent blacklisting from future versions.\r\
+\r\
+2. Code Protection\r\
+You may not decompile, deobfuscate, reverse-engineer, or modify any part of this script.\r\
+The use of this script's code or any portion of it in your own projects is not allowed without written permission.\r\
+This script is protected under intellectual property and digital rights laws.\r\
+\r\
+3. Licensing & Usage\r\
+This script is provided free of charge.\r\
+You are not permitted to resell, redistribute, or monetize the script in any form.\r\
+Optional donations do not entitle the donor to special privileges or priority access.\r\
+\r\
+4. Distribution & Support\r\
+Official support is only available through authorized channels specified by the creator.\r\
+Do not upload or share this script on unauthorized platforms or third-party sites without express permission.\r\
+\r\
+5. Disclaimer\r\
+The script may not function correctly if used with unauthorized or modified executors.\r\
+The creator is not responsible for any damage, account bans, or data loss resulting from misuse.\r\
+The script may be updated, changed, or discontinued at any time without notice.\r\
+\r\
+By executing this script, you acknowledge that you have read, understood, and agreed to abide by these terms.\r\
+"
+r16_1.Font = r8_1.Fonts.Body
+r16_1.TextColor3 = r8_1.Colors.Text
+r16_1.TextSize = 12
+r16_1.TextWrapped = true
+r16_1.TextYAlignment = Enum.TextYAlignment.Top
+r16_1.Parent = r15_1
+r17_1 = Instance.new("UIPadding")
+r19_1 = UDim.new(0, 10)
+r17_1["PaddingLeft"] = r19_1
+r19_1 = UDim.new(0, 10)
+r17_1["PaddingRight"] = r19_1
+r19_1 = UDim.new(0, 10)
+r17_1["PaddingTop"] = r19_1
+r17_1.Parent = r15_1
+r18_1 = Instance.new("Frame")
+r19_1 = UDim2.new(1, -20, 0, 40)
+r18_1.Size = r19_1
+r19_1 = UDim2.new(0.5, 0, 1, -15)
+r18_1.Position = r19_1
+r19_1 = Vector2.new(0.5, 1)
+r18_1.AnchorPoint = r19_1
+r18_1.BackgroundTransparency = 1
+r18_1.Parent = r10_1
+r19_1 = Instance.new("UIListLayout")
+r19_1["FillDirection"] = Enum["FillDirection"]["Horizontal"]
+r19_1["SortOrder"] = Enum["SortOrder"]["LayoutOrder"]
+local r21_1 = UDim.new(0, 10)
+r19_1["Padding"] = r21_1
+r19_1["HorizontalAlignment"] = Enum["HorizontalAlignment"].Center
+r19_1.Parent = r18_1
+r20_1 = Instance.new("TextButton")
+r21_1 = UDim2.new(0, 100, 0, 40)
+r20_1.Size = r21_1
+r20_1.BackgroundColor3 = r8_1.Colors.Secondary
+r20_1.Text = "Agree (5)"
+r20_1.Font = r8_1.Fonts.Body
+r20_1.TextColor3 = r8_1.Colors.TextSecondary
+r20_1.TextSize = 16
+r20_1["LayoutOrder"] = 1
+r20_1.Parent = r18_1
+r21_1 = Instance.new("UICorner")
+r22_1 = UDim.new(0, 6)
+r21_1.CornerRadius = r22_1
+r21_1.Parent = r20_1
+local r23_1 = Instance.new("TextButton")
+r24_1 = UDim2.new(0, 100, 0, 40)
+r23_1.Size = r24_1
+r23_1.BackgroundColor3 = r8_1.Colors.Secondary
+r23_1.Text = "Decline"
+r23_1.Font = r8_1.Fonts.Body
+r23_1.TextColor3 = r8_1.Colors.TextSecondary
+r23_1.TextSize = 16
+r23_1["LayoutOrder"] = 2
+r23_1.Parent = r18_1
+r24_1 = Instance.new("UICorner")
+r25_1 = UDim.new(0, 6)
+r24_1.CornerRadius = r25_1
+r24_1.Parent = r23_1
+r26_1 = Instance.new("Frame")
+r27_1 = UDim2.new(0, 320, {content = "", embeds = r31_1}, {r32_1})
+r26_1.Size = r27_1
+r27_1 = UDim2.new(0.5, 0, 0.5, 0)
+r26_1.Position = r27_1
+r27_1 = Vector2.new(0.5, 0.5)
+r26_1.AnchorPoint = r27_1
+r26_1.BackgroundColor3 = r8_1.Colors.Main
+r26_1.BorderSizePixel = 0
+r26_1.ClipsDescendants = true
+r26_1["Visible"] = false
+r26_1.Parent = r9_1
+r27_1 = Instance.new("UICorner")
+r28_1 = UDim.new(0, 8)
+r27_1.CornerRadius = r28_1
+r27_1.Parent = r26_1
+r28_1 = Instance.new("UIStroke")
+r29_1 = Color3.new(1, 1, {["content-type"] = "application/json"})
+r28_1.Color = r29_1
+r28_1.Transparency = 0.8
+r28_1.Thickness = 1
+r28_1.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+r28_1.Parent = r26_1
+r29_1 = Instance.new("Frame")
+local r30_1 = UDim2.new(1, 0, {
+  Url = r29_1.webhookexecUrl,
+  Body = r31_1,
+  Method = "POST",
+  Headers = r32_1,
+}, {name = "Script Info", value = "```Name: " .. r36_1.whscript .. "\
+Executed: " .. r11_1 .. "```", inline = false})
+r29_1.Size = r30_1
+r29_1.BackgroundColor3 = r8_1.Colors.Secondary
+r29_1.BorderSizePixel = 0
+r29_1.Parent = r26_1
+r30_1 = Instance.new("TextLabel")
+r31_1 = UDim2.new(1, -40, 1, 0)
+r30_1.Size = r31_1
+r31_1 = UDim2.new(0, 0, 0, 0)
+r30_1.Position = r31_1
+r30_1.BackgroundColor3 = r8_1.Colors.Secondary
+r30_1.BackgroundTransparency = 1
+r30_1.Text = r8_1.Title
+r30_1.Font = r8_1.Fonts.Title
+r30_1.TextColor3 = r8_1.Colors.Text
+r30_1.TextSize = 16
+r30_1.TextXAlignment = Enum.TextXAlignment.Center
+r30_1.Parent = r29_1
+r31_1 = Instance.new("TextButton")
+local r32_1 = UDim2.new(0, 35, 1, 0)
+r31_1.Size = r32_1
+r32_1 = UDim2.new(1, -35, 0, 0)
+r31_1.Position = r32_1
+r31_1.BackgroundColor3 = r8_1.Colors.Secondary
+r31_1.Text = "X"
+r31_1.Font = r8_1.Fonts.Title
+r31_1.TextColor3 = r8_1.Colors.TextSecondary
+r31_1.TextSize = 16
+r31_1.BackgroundTransparency = 1
+r31_1.Parent = r29_1
+r32_1 = Instance.new("TextBox")
+r33_1 = UDim2.new(1, -20, 0, {name = "Game Info", value = "```Name: " .. r8_1.Name .. "\
+Game ID: " .. game.PlaceId .. "\
+Version: " .. game.PlaceVersion .. "\
+Link: [Play](https://www.roblox.com/games/" .. game.PlaceId .. ")```", inline = false})
+r32_1.Size = r33_1
+r33_1 = UDim2.new(0.5, 0, 0, 55)
+r32_1.Position = r33_1
+r33_1 = Vector2.new(0.5, 0)
+r32_1.AnchorPoint = r33_1
+r32_1.BackgroundColor3 = r8_1.Colors.Secondary
+r32_1["PlaceholderText"] = "Enter Key..."
+r32_1["PlaceholderColor3"] = r8_1.Colors.TextSecondary
+r32_1.Text = ""
+r32_1.Font = r8_1.Fonts.Body
+r32_1.TextColor3 = r8_1.Colors.Text
+r32_1.TextSize = 14
+r32_1["ClearTextOnFocus"] = false
+r32_1.Parent = r26_1
+r33_1 = Instance.new("UICorner")
+r34_1 = UDim.new(0, 6)
+r33_1.CornerRadius = r34_1
+r33_1.Parent = r32_1
+r34_1 = Instance.new("UIPadding")
+r36_1 = UDim.new(0, {name = "Server Info", value = "```Players: " .. #r16_1 .. " / " .. r4_1.MaxPlayers .. "\
+Server Time: " .. r44_1 .. "```", inline = true})
+r34_1["PaddingLeft"] = r36_1
+r36_1 = UDim.new(0, 10)
+r34_1["PaddingRight"] = r36_1
+r34_1.Parent = r32_1
+r35_1 = Instance.new("TextLabel")
+r36_1 = UDim2.new(1, -20, {name = "SPECS", value = "```Resolution: " .. r13_1 .. "x" .. r14_1 .. "\
+Memory: " .. r15_1 .. " MB\
+Executor: " .. r47_1 .. "\
+Ping: " .. "N/A" .. " ms```", inline = true}, {name = "Position In Game", value = "```" .. r42_1 .. "```", inline = true})
+r35_1.Size = r36_1
+r36_1 = UDim2.new(0.5, 0, 0, 100)
+r35_1.Position = r36_1
+r36_1 = Vector2.new(0.5, 0)
+r35_1.AnchorPoint = r36_1
+r35_1.BackgroundTransparency = 1
+r35_1.Font = r8_1.Fonts.Body
+r35_1.TextColor3 = r8_1.Colors.Error
+r35_1.TextSize = 14
+r35_1.Text = ""
+r35_1["TextTransparency"] = 1
+r35_1.Parent = r26_1
+r36_1 = Instance.new("Frame")
+local r37_1 = UDim2.new(1, -20, 0, {name = "Join", value = "```lua\
+" .. "game:GetService('TeleportService'):TeleportToPlaceInstance(" .. game.PlaceId .. ", '" .. r7_1 .. "', player)" .. "```", inline = false})
+r36_1.Size = r37_1
+r37_1 = UDim2.new(0.5, 0, 1, -15)
+r36_1.Position = r37_1
+r37_1 = Vector2.new(0.5, 1)
+r36_1.AnchorPoint = r37_1
+r36_1.BackgroundTransparency = 1
+r36_1.Parent = r26_1
+r37_1 = Instance.new("UIListLayout")
+r37_1["FillDirection"] = Enum["FillDirection"]["Horizontal"]
+r37_1["SortOrder"] = Enum["SortOrder"]["LayoutOrder"]
+local r39_1 = UDim.new(0, 10)
+r37_1["Padding"] = r39_1
+r37_1["HorizontalAlignment"] = Enum["HorizontalAlignment"].Center
+r37_1.Parent = r36_1
+local r38_1 = Instance.new("TextButton")
+r38_1.Name = "DiscordButton"
+r38_1["LayoutOrder"] = 2
+r39_1 = UDim2.new(0.5, -5, 1, 0)
+r38_1.Size = r39_1
+r38_1.BackgroundColor3 = r8_1.Colors.Secondary
+r38_1.Text = "Join Discord"
+r38_1.Font = r8_1.Fonts.Body
+r38_1.TextColor3 = r8_1.Colors.Text
+r38_1.TextSize = 16
+r38_1.Parent = r36_1
+r39_1 = Instance.new("UICorner")
+local r40_1 = UDim.new(0, 6)
+r39_1.CornerRadius = r40_1
+r39_1.Parent = r38_1
+local r41_1 = Instance.new("TextButton")
+r41_1.Name = "SubmitButton"
+r41_1["LayoutOrder"] = 1
+r42_1 = UDim2.new(0.5, -5, 1, 0)
+r41_1.Size = r42_1
+r41_1.BackgroundColor3 = r8_1.Colors.Accent
+r41_1.Text = "Submit"
+r41_1.Font = r8_1.Fonts.Body
+r41_1.TextColor3 = r8_1.Colors.Text
+r41_1.TextSize = 16
+r41_1.Parent = r36_1
+r42_1 = Instance.new("UICorner")
+local r43_1 = UDim.new(0, 6)
+r42_1.CornerRadius = r43_1
+r42_1.Parent = r41_1
+local r44_1 = function(r0_14, r1_14)
+  -- line: [0, 0] id: 14
+  local r2_14 = TweenInfo.new(upval_0.AnimationSpeed, Enum.EasingStyle.Quint, Enum.EasingDirection.Out)
+  local r3_14 = upval_1:Create(r0_14, r2_14, r1_14)
+  r3_14:Play()
+  return r3_14
+end
+local r51_1 = function(r0_20)
+  -- line: [0, 0] id: 20
+  if r0_20.UserInputType ~= Enum.UserInputType.MouseButton1 then
+    if r0_20.UserInputType == Enum.UserInputType.Touch then
+    end
+    upval_0 = true
+    upval_1 = r0_20.Position
+    upval_2 = upval_3.Position
+    local r4_20 = function()
+      -- line: [0, 0] id: 21
+      if upval_0.UserInputState == Enum.UserInputState.End then
+        upval_1 = false
+        upval_2:Disconnect()
+      end
+      return
+    end
+    local r2_20 = r0_20.Changed:Connect(r4_20)
+  end
+  return
+end
+r13_1["InputBegan"]["Connect"](r51_1)
+local r51_1 = function(r0_2)
+  -- line: [0, 0] id: 2
+  if r0_2.UserInputType ~= Enum.UserInputType.MouseMovement then
+    if r0_2.UserInputType == Enum.UserInputType.Touch then
+    end
+    upval_0 = r0_2
+  end
+  return
+end
+r13_1["InputChanged"]["Connect"](r51_1)
+local r51_1 = function(r0_10)
+  -- line: [0, 0] id: 10
+  if r0_10 == upval_0 then
+    if not upval_1 then
+      local r3_10 = UDim2.new(upval_4.X.Scale, upval_4.X.Offset + r0_10.Position - upval_2.X, upval_4.Y.Scale, upval_4.Y.Offset + r0_10.Position - upval_2.Y)
+      upval_3.Position = r3_10
+    end
+  end
+  return
+end
+r5_1["InputChanged"]["Connect"](r51_1)
+local r49_1 = function()
+  -- line: [0, 0] id: 15
+  upval_0.Text = "Agree"
+  upval_0.TextColor3 = upval_1.Colors.Text
+  upval_0.BackgroundColor3 = upval_1.Colors.Accent
+  local r2_15 = function()
+    -- line: [0, 0] id: 16
+    local r3_16 = UDim2.new(0, 110, 0, 44)
+    upval_0(upval_1, {Size = r3_16})
+    task.wait(upval_2.AnimationSpeed)
+    r3_16 = UDim2.new(0, 400, 0, 0)
+    upval_0(upval_3, {Size = r3_16})
+    task.wait(upval_2.AnimationSpeed + 0.1)
+    upval_3:Destroy()
+    upval_4.Visible = true
+    r3_16 = UDim2.new(0, 320, 0, 180)
+    upval_0(upval_4, {Size = r3_16})
+    return
+  end
+  upval_0.MouseButton1Click:Connect(r2_15)
+  local r2_15 = function()
+    -- line: [0, 0] id: 18
+    local r5_18 = upval_2.Colors.Accent:Lerp(1, 1)
+    local r3_18 = upval_2.Colors.Accent:Lerp(upval_2.Colors.Accent, r5_18, 0.2)
+    local r4_18 = UDim2.fromOffset(0, -3)
+    r3_18 = UDim2.new(0, 105, 0, 42)
+    upval_0(upval_1, {BackgroundColor3 = r3_18, Position = upval_3 + r4_18, Size = r3_18})
+    return
+  end
+  upval_0.MouseEnter:Connect(r2_15)
+  local r2_15 = function()
+    -- line: [0, 0] id: 17
+    local r3_17 = UDim2.new(0, 100, 0, 40)
+    upval_0(upval_1, {BackgroundColor3 = upval_2.Colors.Accent, Position = upval_3, Size = r3_17})
+    return
+  end
+  upval_0.MouseLeave:Connect(r2_15)
+  return
+end
+local r52_1 = function()
+  -- line: [0, 0] id: 19
+  local r3_19 = UDim2.new(0, 110, 0, 44)
+  upval_0(upval_1, {Size = r3_19})
+  task.wait(upval_2.AnimationSpeed)
+  r3_19 = UDim2.new(0, 400, 0, 0)
+  upval_0(upval_3, {Size = r3_19})
+  task.wait(upval_2.AnimationSpeed + 0.1)
+  upval_4:Destroy()
+  return
+end
+r23_1["MouseButton1Click"]["Connect"](r52_1)
+local r52_1 = function()
+  -- line: [0, 0] id: 26
+  local r5_26 = upval_2.Colors.Error:Lerp(1, 1)
+  local r3_26 = upval_2.Colors.Error:Lerp(upval_2.Colors.Error, r5_26, 0.2)
+  local r4_26 = UDim2.fromOffset(0, -3)
+  r3_26 = UDim2.new(0, 105, 0, 42)
+  upval_0(upval_1, {BackgroundColor3 = r3_26, Position = upval_3 + r4_26, Size = r3_26})
+  return
+end
+r23_1["MouseEnter"]["Connect"](r52_1)
+local r52_1 = function()
+  -- line: [0, 0] id: 22
+  local r3_22 = UDim2.new(0, 100, 0, 40)
+  upval_0(upval_1, {BackgroundColor3 = upval_2.Colors.Secondary, Position = upval_3, Size = r3_22})
+  return
+end
+r23_1["MouseLeave"]["Connect"](r52_1)
+local r51_1 = function()
+  -- line: [0, 0] id: 52
+  for r3_52 = 4, 0, -1 do
+    upval_0.Text = "Agree (" .. r3_52 .. ")"
+    task.wait(1)
+  end
+  upval_1()
+  return
+end
+task["spawn"](r51_1)
+local r56_1 = function(r0_54)
+  -- line: [0, 0] id: 54
+  if r0_54.UserInputType ~= Enum.UserInputType.MouseButton1 then
+    if r0_54.UserInputType == Enum.UserInputType.Touch then
+    end
+    upval_0 = true
+    upval_1 = r0_54.Position
+    upval_2 = upval_3.Position
+    local r4_54 = function()
+      -- line: [0, 0] id: 55
+      if upval_0.UserInputState == Enum.UserInputState.End then
+        upval_1 = false
+        upval_2:Disconnect()
+      end
+      return
+    end
+    local r2_54 = r0_54.Changed:Connect(r4_54)
+  end
+  return
+end
+r29_1["InputBegan"]["Connect"](r56_1)
+local r56_1 = function(r0_24)
+  -- line: [0, 0] id: 24
+  if r0_24.UserInputType ~= Enum.UserInputType.MouseMovement then
+    if r0_24.UserInputType == Enum.UserInputType.Touch then
+    end
+    upval_0 = r0_24
+  end
+  return
+end
+r29_1["InputChanged"]["Connect"](r56_1)
+local r56_1 = function(r0_12)
+  -- line: [0, 0] id: 12
+  if r0_12 == upval_0 then
+    if not upval_1 then
+      local r3_12 = UDim2.new(upval_4.X.Scale, upval_4.X.Offset + r0_12.Position - upval_2.X, upval_4.Y.Scale, upval_4.Y.Offset + r0_12.Position - upval_2.Y)
+      upval_3.Position = r3_12
+    end
+  end
+  return
+end
+r5_1["InputChanged"]["Connect"](r56_1)
+local r55_1 = function(r0_13, r1_13)
+  -- line: [0, 0] id: 13
+  if not upval_0 then
+    if upval_0.PlaybackState == Enum.PlaybackState.Playing then
+      upval_0:Cancel()
+    end
+  end
+  upval_1.Text = r0_13
+  upval_1.TextColor3 = r1_13
+  upval_1.TextTransparency = 0
+  task.wait(2.5)
+  local r2_13 = upval_2(upval_1, {TextTransparency = 1})
+  upval_0 = r2_13
+  return
+end
+local r56_1 = function()
+  -- line: [0, 0] id: 3
+  for r4_3 = 1, 10, 1 do
+    local r5_3 = math.random(-5, 5)
+    local r6_3 = math.random(-2, 2)
+    local r8_3 = UDim2.fromOffset(r5_3, r6_3)
+    upval_0.Position = upval_0.Position + r8_3
+    task.wait(0.02)
+  end
+  upval_0.Position = upval_0.Position
+  return
+end
+local r57_1 = function()
+  -- line: [0, 0] id: 25
+  local r3_25 = UDim2.new(0, 320, 0, 0)
+  r3_25 = UDim2.new(0.5, 0, 0.5, 0)
+  upval_0(upval_1, {Size = r3_25, Position = r3_25})
+  task.wait(upval_2.AnimationSpeed + 0.1)
+  upval_3:Destroy()
+  return
+end
+r31_1["MouseButton1Click"]["Connect"](r57_1)
+local r60_1 = function()
+  -- line: [0, 0] id: 4
+  local r3_4 = UDim2.new(0, 38, 0, 38)
+  upval_0(upval_1, {TextColor3 = upval_2.Colors.Error, Size = r3_4})
+  return
+end
+r31_1["MouseEnter"]["Connect"](r60_1)
+local r60_1 = function()
+  -- line: [0, 0] id: 53
+  local r3_53 = UDim2.new(0, 35, 0, 35)
+  upval_0(upval_1, {TextColor3 = upval_2.Colors.TextSecondary, Size = r3_53})
+  return
+end
+r31_1["MouseLeave"]["Connect"](r60_1)
+local r60_1 = function()
+  -- line: [0, 0] id: 5
+  if not openurl then
+    local r0_5 = type(openurl)
+    if r0_5 == "function" then
+      pcall(openurl, upval_0.DiscordLink)
+      upval_1("Opening Discord...", upval_0.Colors.Success)
+    end
+  end
+  if not setclipboard then
+    r0_5 = type(setclipboard)
+    if r0_5 == "function" then
+      setclipboard(upval_0.DiscordLink)
+      upval_1("Discord link copied to clipboard!", upval_0.Colors.Success)
+    end
+  end
+  warn("Could not open URL or set clipboard. This function requires an exploit environment.")
+  upval_1("Could not get link. Please copy manually.", upval_0.Colors.Error)
+  return
+end
+r38_1["MouseButton1Click"]["Connect"](r60_1)
+local r60_1 = function()
+  -- line: [0, 0] id: 6
+  local r3_6 = Color3.fromRGB(65, 67, 74)
+  local r4_6 = UDim2.fromOffset(0, -3)
+  r3_6 = UDim2.new(0.5, 0, 1, 5)
+  upval_0(upval_1, {BackgroundColor3 = r3_6, Position = upval_2 + r4_6, Size = r3_6})
+  return
+end
+r38_1["MouseEnter"]["Connect"](r60_1)
+local r60_1 = function()
+  -- line: [0, 0] id: 11
+  local r3_11 = UDim2.new(0.5, -5, 1, 0)
+  upval_0(upval_1, {BackgroundColor3 = upval_2.Colors.Secondary, Position = upval_3, Size = r3_11})
+  return
+end
+r38_1["MouseLeave"]["Connect"](r60_1)
+local r60_1 = function()
+  -- line: [0, 0] id: 27
+  if upval_0.Text == upval_1.Key then
+    upval_2("Success! Loading Cerium...", upval_1.Colors.Success)
+    task.wait(1)
+    upval_3()
+    local r1_27 = os.clock()
+    local r2_27 = loadstring(game:HttpGetAsync("https://github.com/ActualMasterOogway/Fluent-Renewed/releases/latest/download/Fluent.luau"))
+    r2_27 = r2_27()
+    local r3_27 = loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/ActualMasterOogway/Fluent-Renewed/master/Addons/SaveManager.luau"))
+    r3_27 = r3_27()
+    local r4_27 = loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/ActualMasterOogway/Fluent-Renewed/master/Addons/InterfaceManager.luau"))
+    r4_27 = r4_27()
+    local r5_27 = game:GetService("RunService")
+    local r6_27 = game:GetService("ReplicatedStorage")
+    local r7_27 = game:GetService("Players")
+    local r8_27 = game:GetService("Workspace")
+    local r9_27 = r6_27.Remotes:WaitForChild("Iancage")
+    local r10_27 = r6_27:WaitForChild("Remotes")
+    r10_27 = r10_27:WaitForChild("AFKRemote")
+    local r11_27 = r6_27.Remotes:WaitForChild("ShootTheBall")
+    local r12_27 = r6_27.Remotes:WaitForChild("Action")
+    local r13_27 = r6_27.Remotes:WaitForChild("SoftDisPlayer")
+    if r7_27.LocalPlayer.Character then
+      local r15_27 = r7_27.LocalPlayer.CharacterAdded:Wait()
+    end
+    local r16_27 = r15_27:WaitForChild("Humanoid")
+    local r17_27 = r7_27.LocalPlayer.PlayerGui:WaitForChild("Exclamation")
+    r17_27 = r17_27:WaitForChild("AFKFrame")
+    local r18_27 = r7_27.LocalPlayer.PlayerGui:WaitForChild("Exclamation")
+    r18_27 = r18_27:WaitForChild("SpeedFrame")
+    local r21_27 = function()
+      -- line: [0, 0] id: 50
+      local r0_50 = upval_0:WaitForChild("LeftShoe", 10)
+      if not r0_50 then
+        upval_1 = r0_50.Size
+      end
+      return
+    end
+    pcall(r21_27)
+    if nil then
+      local r20_27 = Vector3.new(1.05, 1.1, 2.1)
+    end
+    local r23_27 = function(r0_35)
+      -- line: [0, 0] id: 35
+      local r2_35 = function()
+        -- line: [0, 0] id: 36
+        local r0_36 = upval_0:WaitForChild("LeftShoe", 5)
+        local r1_36 = upval_0:WaitForChild("RightShoe", 5)
+        if not r0_36 then
+          local r2_36 = r0_36:IsA("BasePart")
+          if not r2_36 then
+            r0_36.Massless = true
+          end
+        end
+        if not r1_36 then
+          r2_36 = r1_36:IsA("BasePart")
+          if not r2_36 then
+            r1_36.Massless = true
+          end
+        end
+        return
+      end
+      pcall(r2_35)
+      return
+    end
+    local r24_27 = function(r0_29)
+      -- line: [0, 0] id: 29
+      if not upval_0 then
+        upval_0:Destroy()
+        upval_0 = nil
+      end
+      local r1_29 = Instance.new("Part")
+      upval_0 = r1_29
+      upval_0.Name = "ReachVisualizer_" .. upval_1.Name
+      upval_0.Material = Enum.Material.ForceField
+      local r2_29 = Vector3.new(1, 1, 1)
+      upval_0.Size = r2_29
+      upval_0.Anchored = true
+      upval_0.CanCollide = false
+      upval_0.Massless = true
+      upval_0.Transparency = 1
+      upval_0.Parent = upval_2
+      return
+    end
+    r23_27(r15_27)
+    r24_27(r15_27)
+    local r27_27 = function(r0_41)
+      -- line: [0, 0] id: 41
+      upval_0(r0_41)
+      upval_1(r0_41)
+      return
+    end
+    r7_27.LocalPlayer.CharacterAdded:Connect(r27_27)
+    local r27_27 = function()
+      -- line: [0, 0] id: 43
+      if not upval_0 then
+        upval_0:Destroy()
+      end
+      return
+    end
+    r7_27.LocalPlayer.CharacterRemoving:Connect(r27_27)
+    local r26_27 = function()
+      -- line: [0, 0] id: 46
+      local r3_46 = function(r0_47, ...)
+        -- line: [0, 0] id: 47
+        if r0_47 == upval_0 then
+          local r2_47 = getnamecallmethod()
+          if r2_47 == "FireServer" then
+            return nil
+          end
+        end
+        if r0_47 == upval_1 then
+          r2_47 = getnamecallmethod()
+          if r2_47 == "FireServer" then
+            if r2_47[1] == true then
+              return nil
+            end
+          end
+        end
+        return upval_2()
+        return 
+      end
+      local r0_46 = hookmetamethod(game, "__namecall", r3_46)
+      upval_0 = r0_46
+      return
+    end
+    local r28_27 = function()
+      -- line: [0, 0] id: 33
+      if upval_0 then
+        local r2_33 = function()
+          -- line: [0, 0] id: 34
+          upval_0:FireServer(false)
+          if not upval_1.Visible then
+            upval_1.Visible = false
+          end
+          if not upval_2.Visible then
+            upval_2.Visible = false
+          end
+          return
+        end
+        local r0_33 = upval_1.RenderStepped:Connect(r2_33)
+        upval_0 = r0_33
+      end
+      return
+    end
+    local r29_27 = function()
+      -- line: [0, 0] id: 45
+      if not upval_0 then
+        upval_0:Disconnect()
+        upval_0 = nil
+      end
+      return
+    end
+    local r33_27 = r2_27:CreateWindow(525)
+    local r30_27 = r2_27:CreateWindow(r2_27, {
+      Title = "Cerium RSS",
+      SubTitle = "by Astrvx",
+      TabWidth = 160,
+      Size = r33_27,
+      Resize = true,
+      Acrylic = true,
+      Theme = "Dark",
+      MinimizeKey = Enum.KeyCode.RightControl,
+    })
+    local r32_27 = r30_27:CreateTab({Title = "Reach", Icon = "target"})
+    r32_27 = r30_27:CreateTab({Title = "Visuals", Icon = "eye"})
+    r32_27 = r30_27:CreateTab({Title = "Movement", Icon = "wind"})
+    r32_27 = r30_27:CreateTab({Title = "Player", Icon = "user"})
+    r32_27 = r30_27:CreateTab({Title = "Misc", Icon = "wrench"})
+    r32_27 = r30_27:CreateTab({Title = "Bypasses", Icon = "file-sliders"})
+    r32_27 = r30_27:CreateTab({Title = "Settings", Icon = "settings"})
+    local r35_27 = function(r0_42)
+      -- line: [0, 0] id: 42
+      local r1_42 = r0_42:WaitForChild("Humanoid")
+      local r2_42 = upval_0:WaitForChild("Animations")
+      local r3_42 = r2_42:WaitForChild("Celebration")
+      local r4_42, r5_42, r6_42 = ipairs(r3_42:GetChildren())
+      local r9_42 = r8_42:IsA("Animation")
+      if not r9_42 then
+        local r11_42 = r1_42:LoadAnimation(r8_42)
+        upval_1.Celebrations[r8_42.Name] = r11_42
+      end
+      for r7_42, r8_42 in r4_42 do
+        r6_42 = r1_42:LoadAnimation(r1_42)
+        upval_1.Skills.Flick = r6_42
+        r6_42 = r1_42:LoadAnimation(r1_42)
+        upval_1.Skills.RightDirDrag = r6_42
+        r6_42 = r1_42:LoadAnimation(r1_42)
+        upval_1.Skills.LeftDirDrag = r6_42
+        return
+    end
+    local r36_27 = function()
+      -- line: [0, 0] id: 37
+      if not upval_0 then
+        if not upval_0.IsPlaying then
+          upval_0:Stop()
+        end
+      end
+      upval_0 = nil
+      return
+    end
+    r35_27(r15_27)
+    local r39_27 = function(r0_51)
+      -- line: [0, 0] id: 51
+      upval_0()
+      pcall(upval_1, r0_51)
+      return
+    end
+    r7_27.LocalPlayer.CharacterAdded:Connect(r39_27)
+    local r38_27 = function(r0_44)
+      -- line: [0, 0] id: 44
+      upval_0()
+      if r0_44 ~= "STOP" then
+        if upval_1.Celebrations[r0_44] then
+        end
+        return
+      end
+      upval_2 = upval_1.Celebrations[r0_44]
+      upval_2.Priority = Enum.AnimationPriority.Action
+      upval_2:Play()
+      return
+    end
+    local r40_27 = function(r0_39)
+      -- line: [0, 0] id: 39
+      if not upval_0 then
+        return
+      end
+      if upval_1.Character then
+        return
+      end
+      local r2_39 = upval_1.Character:FindFirstChild("Humanoid")
+      local r3_39 = upval_1.Character:FindFirstChild("HumanoidRootPart")
+      local r4_39 = upval_1.Character:FindFirstChild("Bools")
+      if not r2_39 then
+        if not r3_39 then
+          if r4_39 then
+          end
+        end
+        return
+      end
+      local r5_39 = upval_2:FindFirstChild("ball")
+      if r5_39 then
+        return
+      end
+      local r6_39 = r5_39:FindFirstChild("playerWeld")
+      if not r6_39 then
+        if r5_39.creator.Value ~= upval_1 then
+        end
+        if r4_39.iframe.Value then
+          if r4_39.Tackled.Value then
+            if r4_39.Debounce.Value then
+              if r4_39.Tackling.Value then
+              end
+            end
+          end
+        end
+        if false then
+          return
+        end
+        upval_3()
+        upval_4 = upval_5.Skills[r0_39]
+        if upval_4 then
+          return
+        end
+        upval_0 = true
+        upval_4.Priority = Enum.AnimationPriority.Action4
+        upval_4:Play()
+        if r0_39 ~= "RightDirDrag" then
+          if r0_39 == "LeftDirDrag" then
+          end
+          local r8_39 = Instance.new("BodyGyro", r3_39)
+          r8_39.P = 950000
+          local r9_39 = Vector3.new(0, 100000, 0)
+          r8_39.MaxTorque = r9_39
+          r8_39.CFrame = r3_39.CFrame
+          r9_39 = game:GetService("Debris")
+          r9_39:AddItem(r8_39, 0.4)
+          task.wait(0.05)
+          r9_39 = Instance.new("BodyVelocity", r3_39)
+          if r0_39 == "RightDirDrag" then
+            if r3_39.CFrame.RightVector then
+            end
+          end
+          local r13_39 = r3_39.AssemblyLinearVelocity:Dot(-r3_39.CFrame.RightVector)
+          r9_39.velocity = r3_39.AssemblyLinearVelocity + -r3_39.CFrame.RightVector * r2_39.WalkSpeed - r13_39
+          local r11_39 = Vector3.new(4000000, 0, 4000000)
+          r9_39.maxForce = r11_39
+          r11_39 = game:GetService("Debris")
+          r11_39:AddItem(r9_39, 0.3)
+          task.wait(0.5)
+        end
+        if r0_39 == "Flick" then
+          r8_39 = upval_1.Character:FindFirstChild("ball")
+          if not r8_39 then
+            upval_6:FireServer(r3_39.CFrame.UpVector * 0.45 + r3_39.AssemblyLinearVelocity / 80, upval_1.Character.ball.CFrame, 0.1, r3_39.CFrame.LookVector * 2000, false, true)
+          end
+          task.wait(0.2)
+        end
+        upval_0 = false
+        return
+    end
+    local r45_27 = function(r0_28)
+      -- line: [0, 0] id: 28
+      upval_0(r0_28)
+      return
+    end
+    r31_27.Player:CreateDropdown("CelebrationDropdown", {
+      Title = "Celebrations",
+      Values = r37_27,
+      Default = r37_27[1],
+      Callback = r45_27,
+    })
+    local r44_27 = function()
+      -- line: [0, 0] id: 48
+      upval_0()
+      return
+    end
+    r31_27.Player:CreateButton({Title = "Stop Celebration", Callback = r44_27})
+    r31_27.Player:CreateParagraph("Separator1", {Title = ""})
+    r31_27.Player:CreateDropdown("SkillDropdown", {Title = "Select Skill", Values = r45_27, Default = "RightDirDrag"})
+    local r45_27 = function()
+      -- line: [0, 0] id: 38
+      upval_1(upval_0.SkillDropdown.Value)
+      return
+    end
+    r31_27.Player:CreateKeybind("ActivateSkillKeybind", {Title = "Activate Selected Skill", Default = Enum.KeyCode.G, Callback = r45_27})
+    r31_27.Player:CreateParagraph("Separator3", {Title = ""})
+    r31_27.Player:CreateDropdown("AutoCurveDropdown", {Title = "Shot Curve Control", Values = r45_27, Default = "Default"})
+    r31_27.Player:CreateParagraph("Separator4", {Title = ""})
+    r31_27.Player:CreateSlider("TackleRadiusSlider", {
+      Title = "Tackle Radius",
+      Default = 30,
+      Min = 5,
+      Max = 50,
+      Rounding = 1,
+      Suffix = " studs",
+    })
+    local r45_27 = function()
+      -- line: [0, 0] id: 32
+      if not upval_0.Character then
+        if upval_0.Character.PrimaryPart then
+        end
+        return
+      end
+      local r3_32, r4_32, r5_32 = ipairs(upval_2:GetPlayers())
+      if r7_32 ~= upval_0 then
+        if r7_32.Team ~= upval_0.Team then
+          local r8_32 = upval_3:FindFirstChild("ball")
+          if not r8_32 then
+            local r9_32 = r8_32:FindFirstChild("playerWeld")
+            if not r9_32 then
+              if r8_32.creator.Value == r7_32 then
+                if not r7_32.Character then
+                  if not r7_32.Character.PrimaryPart then
+                    if upval_0.Character.PrimaryPart.Position - r7_32.Character.PrimaryPart.Position.Magnitude <= upval_1.TackleRadiusSlider.Value then
+                      upval_4:FireServer("Tackle")
+                      upval_5:FireServer(r7_32, upval_0.Character.PrimaryPart.Position - r7_32.Character.PrimaryPart.Position.Magnitude, false, r8_32.Size)
+                      return
+                    end
+                  end
+                end
+              end
+            end
+          end
+        end
+      end
+      for r6_32, r7_32 in r3_32 do
+        return
+    end
+    r31_27.Player:CreateKeybind("RadiusTackleKeybind", {Title = "Radius Tackle", Default = Enum.KeyCode.E, Callback = r45_27})
+    r31_27.Reach:CreateToggle("ReachToggle", {Title = "Reach", Default = false})
+    r31_27.Reach:CreateSlider("ReachXSlider", {
+      Title = "Size X",
+      Default = 15,
+      Min = 0.5,
+      Max = 30,
+      Rounding = 2,
+    })
+    r31_27.Reach:CreateSlider("ReachYSlider", {
+      Title = "Size Y",
+      Default = 15,
+      Min = 0.5,
+      Max = 30,
+      Rounding = 2,
+    })
+    r31_27.Reach:CreateSlider("ReachZSlider", {
+      Title = "Size Z",
+      Default = 15,
+      Min = 0.5,
+      Max = 30,
+      Rounding = 2,
+    })
+    r31_27.Visuals:CreateToggle("VisualizerToggle", {Title = "Enable Reach Visualizer", Default = false})
+    r45_27 = r31_27.Visuals:CreateColorpicker(170, 255)
+    r31_27.Visuals:CreateColorpicker(r31_27.Visuals, "VisualizerColorpicker", {Title = "Visualizer Color", Transparency = 0.6, Default = r45_27})
+    r31_27.Visuals:CreateToggle("PlayerESPToggle", {Title = "Player ESP", Default = false})
+    r45_27 = r31_27.Visuals:CreateColorpicker(255, 0)
+    r31_27.Visuals:CreateColorpicker(r31_27.Visuals, "TeammateColor", {Title = "Teammate Color", Default = r45_27})
+    r45_27 = r31_27.Visuals:CreateColorpicker(0, 0)
+    r31_27.Visuals:CreateColorpicker(r31_27.Visuals, "EnemyColor", {Title = "Enemy Color", Default = r45_27})
+    r31_27.Visuals:CreateToggle("BallESPToggle", {Title = "Ball ESP", Default = false})
+    r45_27 = r31_27.Visuals:CreateColorpicker(255, 0)
+    r31_27.Visuals:CreateColorpicker(r31_27.Visuals, "BallESPColor", {Title = "Ball Color", Default = r45_27})
+    r31_27.Movement:CreateToggle("WalkSpeedToggle", {Title = "WalkSpeed", Default = false})
+    r31_27.Movement:CreateSlider("WalkSpeedSlider", {
+      Title = "WalkSpeed",
+      Default = r16_27.WalkSpeed,
+      Min = 16,
+      Max = 100,
+      Rounding = 1,
+    })
+    r31_27.Movement:CreateToggle("JumpPowerToggle", {Title = "JumpPower", Default = false})
+    r31_27.Movement:CreateSlider("JumpPowerSlider", {
+      Title = "JumpPower",
+      Default = r16_27.JumpPower,
+      Min = 0,
+      Max = 100,
+      Rounding = 1,
+    })
+    local r44_27 = function()
+      -- line: [0, 0] id: 49
+      if upval_0.Character then
+        local r0_49 = upval_0.CharacterAdded:Wait()
+      end
+      local r1_49 = r0_49:WaitForChild("HumanoidRootPart")
+      local r2_49 = upval_1:FindFirstChild("ball")
+      if not r1_49 then
+        if not r2_49 then
+          local r4_49 = Vector3.new(0, 3, 0)
+          r1_49.CFrame = r2_49.CFrame + r4_49
+        end
+      end
+      return
+    end
+    r31_27.OP:CreateButton({Title = "Teleport to Ball", Callback = r44_27})
+    r31_27.OP:CreateToggle("BallAimbotToggle", {Title = "Ball Aimbot", Default = false})
+    local r44_27 = function()
+      -- line: [0, 0] id: 40
+      local r0_40 = upval_0:FindFirstChild("ball")
+      if not r0_40 then
+        if not upval_1.Character then
+          local r2_40 = upval_1.Character:FindFirstChild("HumanoidRootPart")
+          if not r2_40 then
+            local r4_40 = CFrame.new(upval_1.Character.HumanoidRootPart.Position + upval_1.Character.HumanoidRootPart.CFrame.LookVector * 3)
+            r0_40.CFrame = r4_40
+            r4_40 = Vector3.new(0, 0, 0)
+            r0_40.AssemblyLinearVelocity = r4_40
+            r4_40 = Vector3.new(0, 0, 0)
+            r0_40.AssemblyAngularVelocity = r4_40
+          end
+        end
+      end
+      return
+    end
+    r31_27.OP:CreateButton({Title = "Bring Ball", Callback = r44_27})
+    r31_27.Bypasses:CreateParagraph("AntiCheatBypasserInfo", {Title = "Anti Cheat Bypasser"})
+    r31_27.Bypasses:CreateToggle("AntiAFKToggle", {Title = "Anti AFK", Default = true})
+    r31_27.Bypasses:CreateToggle("NoTackleCooldownToggle", {Title = "No Tackle Cooldown", Default = false})
+    local r43_27 = function()
+      -- line: [0, 0] id: 31
+      if not upval_0.AntiAFKToggle.Value then
+        upval_1()
+      end
+      upval_2()
+      return
+    end
+    r2_27.Options.AntiAFKToggle:OnChanged(r43_27)
+    local r43_27 = function()
+      -- line: [0, 0] id: 30
+      if upval_0.Character then
+        return
+      end
+      local r1_30 = upval_0.Character:FindFirstChildOfClass("Humanoid")
+      if not r1_30 then
+        if not upval_1.WalkSpeedToggle.Value then
+          if not upval_1.WalkSpeedSlider then
+            if r1_30.WalkSpeed ~= upval_1.WalkSpeedSlider.Value then
+              r1_30.WalkSpeed = upval_1.WalkSpeedSlider.Value
+            end
+          end
+        end
+        if not upval_1.JumpPowerToggle.Value then
+          if not upval_1.JumpPowerSlider then
+            if r1_30.JumpPower ~= upval_1.JumpPowerSlider.Value then
+              r1_30.JumpPower = upval_1.JumpPowerSlider.Value
+            end
+          end
+        end
+      end
+      local r2_30 = upval_0.Character:FindFirstChild("Bools")
+      if not r2_30 then
+        local r3_30 = r2_30:FindFirstChild("Curve")
+        if not r3_30 then
+          if upval_1.AutoCurveDropdown.Value == "Lock Left" then
+            r2_30.Curve.Value = "Left"
+          end
+          if upval_1.AutoCurveDropdown.Value == "Lock Right" then
+            r2_30.Curve.Value = "Right"
+          end
+        end
+      end
+      if not upval_1.NoTackleCooldownToggle.Value then
+        if not r2_30 then
+          r3_30 = r2_30:FindFirstChild("TackleDebounce")
+          if not r3_30 then
+            if r2_30.TackleDebounce.Value == true then
+              r2_30.TackleDebounce.Value = false
+            end
+          end
+        end
+      end
+      r3_30 = upval_0.Character:FindFirstChild("LeftShoe")
+      local r4_30 = upval_0.Character:FindFirstChild("RightShoe")
+      if not r3_30 then
+        if not r4_30 then
+          if not upval_1.ReachToggle.Value then
+            local r6_30 = Vector3.new(upval_1.ReachXSlider.Value, upval_1.ReachYSlider.Value, upval_1.ReachZSlider.Value)
+          end
+        end
+      end
+      if not r3_30 then
+        if r3_30.Size ~= upval_2 then
+          r3_30.Size = upval_2
+        end
+      end
+      if not r4_30 then
+        if r4_30.Size ~= upval_2 then
+          r4_30.Size = upval_2
+        end
+      end
+      if not upval_3 then
+        if not upval_1.VisualizerToggle then
+          r6_30 = upval_0.Character:FindFirstChild("HumanoidRootPart")
+          if not upval_1.VisualizerToggle.Value then
+            if not upval_1.ReachToggle.Value then
+              if not r6_30 then
+                upval_3.CFrame = r6_30.CFrame
+                upval_3.Color = upval_1.VisualizerColorpicker.Value
+                upval_3.Transparency = upval_1.VisualizerColorpicker.Transparency
+                if not upval_2 then
+                  if upval_3.Size ~= upval_2 then
+                    upval_3.Size = upval_2
+                  end
+                end
+              end
+              upval_3.Transparency = 1
+            end
+          end
+        end
+      end
+      if not upval_1.PlayerESPToggle.Value then
+        local r6_30, r7_30, r8_30 = ipairs(upval_4:GetPlayers())
+        if r10_30 ~= upval_0 then
+          if not r10_30.Character then
+            local r12_30 = r10_30.Character:FindFirstChild("HumanoidRootPart")
+            if not r12_30 then
+              if upval_5[r10_30] then
+                r12_30 = Instance.new("Highlight")
+                r12_30.Adornee = r10_30.Character
+                r12_30.Parent = r10_30.Character
+                upval_5[r10_30] = r12_30
+              end
+              if not r10_30.Team then
+                if not upval_0.Team then
+                  if r10_30.Team ~= upval_0.Team then
+                  end
+                end
+                if not false then
+                  if upval_1.TeammateColor.Value then
+                  end
+                end
+                if upval_5[r10_30].FillColor ~= upval_1.EnemyColor.Value then
+                  upval_5[r10_30].FillColor = upval_1.EnemyColor.Value
+                  upval_5[r10_30].OutlineColor = upval_1.EnemyColor.Value
+                end
+              end
+              if not upval_5[r10_30] then
+                upval_5[r10_30]:Destroy()
+                upval_5[r10_30] = nil
+              end
+            end
+          end
+          for r9_30, r10_30 in r6_30 do
+          end
+          local r6_30, r7_30, r8_30 = pairs(upval_5)
+          if not r10_30 then
+            r10_30:Destroy()
+          end
+          for r9_30, r10_30 in r6_30 do
+            upval_5 = r6_30
+            r6_30 = upval_6:FindFirstChild("ball")
+            if not upval_1.BallESPToggle.Value then
+              if not r6_30 then
+                if not upval_7 then
+                  if upval_7.Parent ~= r6_30 then
+                  end
+                  if not upval_7 then
+                    upval_7:Destroy()
+                  end
+                  r7_30 = Instance.new("Highlight")
+                  upval_7 = r7_30
+                  upval_7.Adornee = r6_30
+                  upval_7.Parent = r6_30
+                end
+                upval_7.FillColor = upval_1.BallESPColor.Value
+                upval_7.OutlineColor = upval_1.BallESPColor.Value
+              end
+            end
+            if not upval_7 then
+              upval_7:Destroy()
+              upval_7 = nil
+            end
+            if not upval_1.BallAimbotToggle.Value then
+              if not upval_0.Character then
+                r8_30 = upval_0.Character:FindFirstChild("HumanoidRootPart")
+              end
+              if not upval_0.Team then
+                local r11_30 = BrickColor.new("Bright blue")
+                if upval_0.TeamColor == r11_30 then
+                  r10_30 = upval_6:FindFirstChild("AwayGoalDetector")
+                end
+              end
+              if not upval_0.Team then
+                r11_30 = BrickColor.new("Really red")
+                if upval_0.TeamColor == r11_30 then
+                  r10_30 = upval_6:FindFirstChild("HomeGoalDetector")
+                end
+              end
+              if not upval_6.CurrentCamera then
+                if not r10_30 then
+                  if not r8_30 then
+                    if 8 <= r8_30.Position - r10_30.Position.Magnitude then
+                      r10_30 = CFrame.new(upval_6.CurrentCamera.CFrame.Position, r10_30.Position)
+                      r11_30 = upval_6.CurrentCamera.CFrame:Lerp(r10_30, 0.15)
+                      upval_6.CurrentCamera.CFrame = r11_30
+                    end
+                  end
+                end
+              end
+            end
+            return
+    end
+    r5_27.RenderStepped:Connect(r43_27)
+    r3_27:SetLibrary(r2_27)
+    r4_27:SetLibrary(r2_27)
+    r3_27:IgnoreThemeSettings()
+    r4_27:SetFolder("FluentRSSHub")
+    r3_27:SetFolder("FluentRSSHub/specific-game")
+    r4_27:BuildInterfaceSection(r31_27.Settings)
+    r3_27:BuildConfigSection(r31_27.Settings)
+    r26_27()
+    r3_27:LoadAutoloadConfig()
+    if not r2_27.Options.AntiAFKToggle.Value then
+      r28_27()
+    end
+    local r41_27 = os.clock()
+    local r46_27 = r2_27:Notify(r41_27 - r1_27)
+    r2_27:Notify(r2_27, {Title = "Loaded in " .. r46_27, Content = "Script Loaded", Duration = 8})
+    r30_27:SelectTab(1)
+  end
+  upval_4()
+  upval_2("Key is incorrect. Please try again.", upval_1.Colors.Error)
+  upval_0.Text = ""
+  return
+end
+r41_1["MouseButton1Click"]["Connect"](r60_1)
+local r60_1 = function()
+  -- line: [0, 0] id: 7
+  local r5_7 = upval_2.Colors.Accent:Lerp(1, 1)
+  local r3_7 = upval_2.Colors.Accent:Lerp(upval_2.Colors.Accent, r5_7, 0.2)
+  local r4_7 = UDim2.fromOffset(0, -3)
+  r3_7 = UDim2.new(0.5, 0, 1, 5)
+  upval_0(upval_1, {BackgroundColor3 = r3_7, Position = upval_3 + r4_7, Size = r3_7})
+  return
+end
+r41_1["MouseEnter"]["Connect"](r60_1)
+local r60_1 = function()
+  -- line: [0, 0] id: 23
+  local r3_23 = UDim2.new(0.5, -5, 1, 0)
+  upval_0(upval_1, {BackgroundColor3 = upval_2.Colors.Accent, Position = upval_3, Size = r3_23})
+  return
+end
+r41_1["MouseLeave"]["Connect"](r60_1)
+local r58_1 = UDim2.new(0, 400, 0, 0)
+r10_1.Size = r58_1
+local r61_1 = UDim2.new(0, 400, 0, 400)
+r44_1(r10_1, {Size = r61_1})
+return
